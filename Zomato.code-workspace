@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "restaurant-recommender",
+			"path": "../restaurant-recommender"
+		},
+		{
+			"name": "Zomato",
+			"path": "."
+		}
+	]
+}
